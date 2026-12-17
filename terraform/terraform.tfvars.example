@@ -1,0 +1,5 @@
+aws_region      = "eu-central-1"
+project         = "blog-api"
+image_tag       = "v1"
+use_nat_gateway = false
+alert_email     = "you@example.com"

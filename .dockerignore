@@ -1,0 +1,10 @@
+.git
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+terraform
+docs
+*.md
